@@ -1,0 +1,150 @@
+{
+  "id": 3,
+  "url": "https://en.wikipedia.org/wiki/Machine_learning",
+  "title": "Machine learning",
+  "summary": "Machine learning (ML) is a method of data analysis that automates analytical model building. It is a branch of artificial intelligence (AI) that is based on the idea that systems can learn from data, identify patterns and make decisions with minimal human intervention.",
+  "key_entities": {
+    "people": [
+      "Arthur Samuel",
+      "Tom Mitchell",
+      "Geoffrey Hinton",
+      "Yann LeCun"
+    ],
+    "organizations": [
+      "Stanford University",
+      "MIT",
+      "Google",
+      "OpenAI"
+    ],
+    "locations": [
+      "United States",
+      "Canada",
+      "United Kingdom"
+    ]
+  },
+  "sections": [
+    "History and relationships to other fields",
+    "Theory",
+    "Approaches",
+    "Applications",
+    "Limitations",
+    "Ethics"
+  ],
+  "questions": [
+    {
+      "question": "Who coined the term 'machine learning'?",
+      "options": [
+        "Alan Turing",
+        "Arthur Samuel",
+        "John McCarthy",
+        "Marvin Minsky"
+      ],
+      "answer": "Arthur Samuel",
+      "explanation": "Arthur Samuel, an American pioneer in computer gaming and artificial intelligence, coined the term 'machine learning' in 1959.",
+      "difficulty": "hard",
+      "section": "History and relationships to other fields"
+    },
+    {
+      "question": "What is the primary goal of machine learning?",
+      "options": [
+        "To replace human workers",
+        "To enable systems to learn from data and make decisions",
+        "To create faster computers",
+        "To reduce data storage needs"
+      ],
+      "answer": "To enable systems to learn from data and make decisions",
+      "explanation": "Machine learning enables systems to automatically learn from data, identify patterns, and make decisions with minimal human intervention.",
+      "difficulty": "easy",
+      "section": "Theory"
+    },
+    {
+      "question": "Which of the following is a type of machine learning?",
+      "options": [
+        "Supervised learning",
+        "Manual learning",
+        "Static learning",
+        "Fixed learning"
+      ],
+      "answer": "Supervised learning",
+      "explanation": "Supervised learning is one of the main types of machine learning, where algorithms learn from labeled training data.",
+      "difficulty": "easy",
+      "section": "Approaches"
+    },
+    {
+      "question": "What is unsupervised learning?",
+      "options": [
+        "Learning without a teacher",
+        "Learning from unlabeled data to find hidden patterns",
+        "Learning without computers",
+        "Learning without algorithms"
+      ],
+      "answer": "Learning from unlabeled data to find hidden patterns",
+      "explanation": "Unsupervised learning involves training algorithms on unlabeled data to discover hidden patterns or intrinsic structures.",
+      "difficulty": "medium",
+      "section": "Approaches"
+    },
+    {
+      "question": "Which machine learning technique is inspired by biological neural networks?",
+      "options": [
+        "Decision trees",
+        "Neural networks",
+        "Linear regression",
+        "K-means clustering"
+      ],
+      "answer": "Neural networks",
+      "explanation": "Neural networks are computing systems inspired by biological neural networks that constitute animal brains.",
+      "difficulty": "medium",
+      "section": "Approaches"
+    },
+    {
+      "question": "What is reinforcement learning?",
+      "options": [
+        "Learning through rewards and penalties",
+        "Learning by memorization",
+        "Learning without feedback",
+        "Learning through repetition only"
+      ],
+      "answer": "Learning through rewards and penalties",
+      "explanation": "Reinforcement learning is an area of machine learning where agents learn to make decisions by receiving rewards or penalties for their actions.",
+      "difficulty": "medium",
+      "section": "Approaches"
+    },
+    {
+      "question": "In which field is machine learning commonly applied?",
+      "options": [
+        "Only computer science",
+        "Image recognition, natural language processing, and recommendation systems",
+        "Only mathematics",
+        "Only statistics"
+      ],
+      "answer": "Image recognition, natural language processing, and recommendation systems",
+      "explanation": "Machine learning has wide applications including image recognition, natural language processing, recommendation systems, and many other domains.",
+      "difficulty": "easy",
+      "section": "Applications"
+    },
+    {
+      "question": "What is a major limitation of machine learning?",
+      "options": [
+        "It requires too much data",
+        "It can perpetuate biases present in training data",
+        "It is too fast",
+        "It requires no computational resources"
+      ],
+      "answer": "It can perpetuate biases present in training data",
+      "explanation": "Machine learning systems can perpetuate and amplify biases present in their training data, which is a significant ethical concern.",
+      "difficulty": "hard",
+      "section": "Ethics"
+    }
+  ],
+  "related_topics": [
+    "Artificial intelligence",
+    "Deep learning",
+    "Neural networks",
+    "Data science",
+    "Pattern recognition",
+    "Statistical learning",
+    "Natural language processing",
+    "Computer vision"
+  ]
+}
+

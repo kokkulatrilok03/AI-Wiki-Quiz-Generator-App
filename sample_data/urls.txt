@@ -1,0 +1,17 @@
+# Example Wikipedia URLs Tested
+
+## Computer Science & Technology
+https://en.wikipedia.org/wiki/Alan_Turing
+https://en.wikipedia.org/wiki/Python_(programming_language)
+https://en.wikipedia.org/wiki/Machine_learning
+https://en.wikipedia.org/wiki/Quantum_computing
+
+## Science & History
+https://en.wikipedia.org/wiki/Albert_Einstein
+https://en.wikipedia.org/wiki/Artificial_intelligence
+https://en.wikipedia.org/wiki/Neural_network
+
+## Additional Test Cases
+https://en.wikipedia.org/wiki/Deep_learning
+https://en.wikipedia.org/wiki/Natural_language_processing
+

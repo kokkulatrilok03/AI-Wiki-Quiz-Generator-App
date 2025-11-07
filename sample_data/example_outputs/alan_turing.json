@@ -1,0 +1,138 @@
+{
+  "id": 1,
+  "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+  "title": "Alan Turing",
+  "summary": "Alan Mathison Turing OBE FRS was a British mathematician, computer scientist, logician, cryptanalyst, philosopher, and theoretical biologist. Turing was highly influential in the development of theoretical computer science, providing a formalisation of the concepts of algorithm and computation with the Turing machine, which can be considered a model of a general-purpose computer.",
+  "key_entities": {
+    "people": [
+      "Alan Turing",
+      "Alonzo Church",
+      "John von Neumann",
+      "Gordon Welchman"
+    ],
+    "organizations": [
+      "University of Cambridge",
+      "Bletchley Park",
+      "National Physical Laboratory",
+      "University of Manchester"
+    ],
+    "locations": [
+      "United Kingdom",
+      "Maida Vale",
+      "Warrington"
+    ]
+  },
+  "sections": [
+    "Early life and education",
+    "Career and research",
+    "World War II",
+    "Early computers and the Turing test",
+    "Pattern formation and mathematical biology",
+    "Prosecution for homosexuality and death",
+    "Legacy and tributes"
+  ],
+  "questions": [
+    {
+      "question": "Where did Alan Turing study mathematics?",
+      "options": [
+        "Oxford University",
+        "Cambridge University",
+        "Harvard University",
+        "Princeton University"
+      ],
+      "answer": "Cambridge University",
+      "explanation": "Turing studied mathematics at King's College, Cambridge, where he was awarded first-class honours in 1934.",
+      "difficulty": "easy",
+      "section": "Early life and education"
+    },
+    {
+      "question": "What was Alan Turing's main contribution during World War II?",
+      "options": [
+        "Developing radar technology",
+        "Breaking the Enigma code",
+        "Creating atomic weapons",
+        "Designing jet engines"
+      ],
+      "answer": "Breaking the Enigma code",
+      "explanation": "Turing worked at Bletchley Park and was instrumental in breaking the German Enigma cipher, which significantly shortened the war.",
+      "difficulty": "medium",
+      "section": "World War II"
+    },
+    {
+      "question": "What is the Turing machine?",
+      "options": [
+        "A physical computing device",
+        "A mathematical model of computation",
+        "A type of encryption machine",
+        "A mechanical calculator"
+      ],
+      "answer": "A mathematical model of computation",
+      "explanation": "The Turing machine is an abstract mathematical model that formalizes the concept of algorithm and computation, serving as a model for general-purpose computers.",
+      "difficulty": "medium",
+      "section": "Career and research"
+    },
+    {
+      "question": "What is the Turing test designed to evaluate?",
+      "options": [
+        "Computer processing speed",
+        "Machine intelligence and ability to exhibit human-like behavior",
+        "Network security",
+        "Data storage capacity"
+      ],
+      "answer": "Machine intelligence and ability to exhibit human-like behavior",
+      "explanation": "The Turing test evaluates a machine's ability to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human.",
+      "difficulty": "hard",
+      "section": "Early computers and the Turing test"
+    },
+    {
+      "question": "Which organization did Turing work for during World War II?",
+      "options": [
+        "MI5",
+        "Bletchley Park",
+        "Royal Air Force",
+        "Naval Intelligence"
+      ],
+      "answer": "Bletchley Park",
+      "explanation": "Turing worked at Bletchley Park, the British codebreaking center, where he helped break the Enigma code.",
+      "difficulty": "easy",
+      "section": "World War II"
+    },
+    {
+      "question": "What was Turing's contribution to mathematical biology?",
+      "options": [
+        "Studying plant growth patterns",
+        "Modeling morphogenesis and pattern formation",
+        "Analyzing DNA structure",
+        "Researching animal behavior"
+      ],
+      "answer": "Modeling morphogenesis and pattern formation",
+      "explanation": "Turing published work on morphogenesis, explaining how patterns in nature (like stripes on animals) could arise from chemical reactions and diffusion.",
+      "difficulty": "hard",
+      "section": "Pattern formation and mathematical biology"
+    },
+    {
+      "question": "In which year was Alan Turing prosecuted for homosexuality?",
+      "options": [
+        "1950",
+        "1952",
+        "1954",
+        "1956"
+      ],
+      "answer": "1952",
+      "explanation": "Turing was prosecuted in 1952 for homosexual acts, which were illegal in the UK at that time. He accepted chemical castration as an alternative to prison.",
+      "difficulty": "medium",
+      "section": "Prosecution for homosexuality and death"
+    }
+  ],
+  "related_topics": [
+    "Cryptography",
+    "Enigma machine",
+    "Computer science history",
+    "Turing completeness",
+    "Artificial intelligence",
+    "Code breaking",
+    "Theoretical computer science",
+    "Morphogenesis"
+  ]
+}
+

@@ -1,0 +1,150 @@
+{
+  "id": 4,
+  "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+  "title": "Quantum computing",
+  "summary": "A quantum computer is a computer that takes advantage of quantum mechanical phenomena. At small scales, physical matter exhibits properties of both particles and waves, and quantum computing leverages this behavior using specialized hardware that supports quantum state preparation, manipulation, and measurement.",
+  "key_entities": {
+    "people": [
+      "Richard Feynman",
+      "David Deutsch",
+      "Peter Shor",
+      "John Preskill"
+    ],
+    "organizations": [
+      "IBM",
+      "Google",
+      "Microsoft",
+      "Rigetti Computing"
+    ],
+    "locations": [
+      "United States",
+      "Canada",
+      "United Kingdom"
+    ]
+  },
+  "sections": [
+    "History",
+    "Principles of operation",
+    "Quantum information science",
+    "Differences from classical computing",
+    "Applications",
+    "Challenges"
+  ],
+  "questions": [
+    {
+      "question": "What fundamental principle does quantum computing leverage?",
+      "options": [
+        "Classical physics",
+        "Quantum mechanical phenomena",
+        "Traditional binary logic",
+        "Analog computing"
+      ],
+      "answer": "Quantum mechanical phenomena",
+      "explanation": "Quantum computing takes advantage of quantum mechanical phenomena like superposition and entanglement to perform computations.",
+      "difficulty": "easy",
+      "section": "Principles of operation"
+    },
+    {
+      "question": "What is a quantum bit or qubit?",
+      "options": [
+        "A classical bit with quantum properties",
+        "The basic unit of quantum information that can exist in superposition",
+        "A faster version of a regular bit",
+        "A bit that only works in quantum computers"
+      ],
+      "answer": "The basic unit of quantum information that can exist in superposition",
+      "explanation": "A qubit is the quantum analog of a classical bit, which can exist in a superposition of states, not just 0 or 1.",
+      "difficulty": "medium",
+      "section": "Principles of operation"
+    },
+    {
+      "question": "What is quantum superposition?",
+      "options": [
+        "A quantum bit being in multiple states simultaneously",
+        "A classical bit being 0 and 1",
+        "Multiple computers working together",
+        "A single state at a time"
+      ],
+      "answer": "A quantum bit being in multiple states simultaneously",
+      "explanation": "Quantum superposition allows a qubit to exist in multiple states simultaneously, unlike classical bits which are either 0 or 1.",
+      "difficulty": "medium",
+      "section": "Principles of operation"
+    },
+    {
+      "question": "Which physicist is often credited with the idea of quantum computing?",
+      "options": [
+        "Albert Einstein",
+        "Richard Feynman",
+        "Stephen Hawking",
+        "Niels Bohr"
+      ],
+      "answer": "Richard Feynman",
+      "explanation": "Richard Feynman proposed the idea of quantum computing in 1982, suggesting that quantum systems could be used to simulate other quantum systems.",
+      "difficulty": "hard",
+      "section": "History"
+    },
+    {
+      "question": "What is quantum entanglement?",
+      "options": [
+        "When qubits are physically connected",
+        "A phenomenon where qubits become correlated in ways that cannot be explained by classical physics",
+        "When quantum computers are networked together",
+        "A type of quantum error"
+      ],
+      "answer": "A phenomenon where qubits become correlated in ways that cannot be explained by classical physics",
+      "explanation": "Quantum entanglement is a phenomenon where qubits become correlated such that the state of one qubit instantaneously affects the state of another, regardless of distance.",
+      "difficulty": "hard",
+      "section": "Principles of operation"
+    },
+    {
+      "question": "What is a major application area for quantum computing?",
+      "options": [
+        "Only scientific research",
+        "Cryptography, drug discovery, and optimization problems",
+        "Only gaming",
+        "Only web browsing"
+      ],
+      "answer": "Cryptography, drug discovery, and optimization problems",
+      "explanation": "Quantum computing has potential applications in cryptography (breaking and creating secure codes), drug discovery (molecular simulation), and solving complex optimization problems.",
+      "difficulty": "medium",
+      "section": "Applications"
+    },
+    {
+      "question": "What is a major challenge in quantum computing?",
+      "options": [
+        "Quantum computers are too fast",
+        "Quantum decoherence and error correction",
+        "Quantum computers are too cheap",
+        "Quantum computers require no maintenance"
+      ],
+      "answer": "Quantum decoherence and error correction",
+      "explanation": "Quantum decoherence (loss of quantum state) and the need for error correction are major challenges in building practical quantum computers.",
+      "difficulty": "hard",
+      "section": "Challenges"
+    },
+    {
+      "question": "How does quantum computing differ from classical computing?",
+      "options": [
+        "It uses the same binary system",
+        "It can process information in parallel through superposition and entanglement",
+        "It is slower",
+        "It uses only classical physics"
+      ],
+      "answer": "It can process information in parallel through superposition and entanglement",
+      "explanation": "Quantum computing differs from classical computing by leveraging superposition and entanglement to process information in ways that classical computers cannot, potentially solving certain problems exponentially faster.",
+      "difficulty": "medium",
+      "section": "Differences from classical computing"
+    }
+  ],
+  "related_topics": [
+    "Quantum mechanics",
+    "Quantum information science",
+    "Quantum cryptography",
+    "Quantum algorithms",
+    "Superposition",
+    "Quantum entanglement",
+    "Qubit",
+    "Quantum supremacy"
+  ]
+}
+

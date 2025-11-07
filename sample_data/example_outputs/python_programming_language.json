@@ -1,0 +1,146 @@
+{
+  "id": 2,
+  "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+  "title": "Python (programming language)",
+  "summary": "Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented and functional programming.",
+  "key_entities": {
+    "people": [
+      "Guido van Rossum",
+      "Tim Peters"
+    ],
+    "organizations": [
+      "Python Software Foundation",
+      "Google",
+      "Dropbox"
+    ],
+    "locations": [
+      "Netherlands",
+      "United States"
+    ]
+  },
+  "sections": [
+    "History",
+    "Design philosophy and features",
+    "Syntax and semantics",
+    "Libraries",
+    "Development environments",
+    "Uses"
+  ],
+  "questions": [
+    {
+      "question": "Who created the Python programming language?",
+      "options": [
+        "Tim Berners-Lee",
+        "Guido van Rossum",
+        "Linus Torvalds",
+        "James Gosling"
+      ],
+      "answer": "Guido van Rossum",
+      "explanation": "Python was created by Guido van Rossum and first released in 1991.",
+      "difficulty": "easy",
+      "section": "History"
+    },
+    {
+      "question": "What is a key design philosophy of Python?",
+      "options": [
+        "Code should be as short as possible",
+        "Code readability with significant indentation",
+        "Maximum performance over readability",
+        "Minimal syntax rules"
+      ],
+      "answer": "Code readability with significant indentation",
+      "explanation": "Python emphasizes code readability, using significant indentation to define code blocks rather than braces or keywords.",
+      "difficulty": "easy",
+      "section": "Design philosophy and features"
+    },
+    {
+      "question": "What type system does Python use?",
+      "options": [
+        "Statically typed",
+        "Dynamically typed",
+        "Strongly typed only",
+        "Weakly typed"
+      ],
+      "answer": "Dynamically typed",
+      "explanation": "Python is dynamically typed, meaning variable types are determined at runtime rather than being explicitly declared.",
+      "difficulty": "medium",
+      "section": "Design philosophy and features"
+    },
+    {
+      "question": "Which of the following is NOT a programming paradigm supported by Python?",
+      "options": [
+        "Object-oriented programming",
+        "Functional programming",
+        "Structured programming",
+        "Low-level programming"
+      ],
+      "answer": "Low-level programming",
+      "explanation": "Python supports structured, object-oriented, and functional programming paradigms, but it is a high-level language, not designed for low-level programming.",
+      "difficulty": "medium",
+      "section": "Design philosophy and features"
+    },
+    {
+      "question": "What is the Zen of Python?",
+      "options": [
+        "A collection of 19 aphorisms about Python design principles",
+        "A Python library for meditation",
+        "A Python framework for web development",
+        "A Python package manager"
+      ],
+      "answer": "A collection of 19 aphorisms about Python design principles",
+      "explanation": "The Zen of Python is a collection of 19 guiding principles for writing computer programs that influence the design of the Python programming language.",
+      "difficulty": "hard",
+      "section": "Design philosophy and features"
+    },
+    {
+      "question": "In which year was Python first released?",
+      "options": [
+        "1989",
+        "1991",
+        "1993",
+        "1995"
+      ],
+      "answer": "1991",
+      "explanation": "Python was first released in 1991 by Guido van Rossum.",
+      "difficulty": "easy",
+      "section": "History"
+    },
+    {
+      "question": "What is Python's garbage collection mechanism?",
+      "options": [
+        "Manual memory management",
+        "Automatic memory management",
+        "Reference counting only",
+        "No memory management"
+      ],
+      "answer": "Automatic memory management",
+      "explanation": "Python uses automatic garbage collection to manage memory, freeing developers from manual memory management tasks.",
+      "difficulty": "medium",
+      "section": "Design philosophy and features"
+    },
+    {
+      "question": "Which organization manages Python development?",
+      "options": [
+        "Python Development Foundation",
+        "Python Software Foundation",
+        "Python Core Team",
+        "Python Community Organization"
+      ],
+      "answer": "Python Software Foundation",
+      "explanation": "The Python Software Foundation (PSF) is a non-profit organization that manages and promotes the Python programming language.",
+      "difficulty": "medium",
+      "section": "History"
+    }
+  ],
+  "related_topics": [
+    "Programming languages",
+    "Software development",
+    "Web development",
+    "Data science",
+    "Machine learning",
+    "Automation",
+    "Scripting languages",
+    "Software engineering"
+  ]
+}
+
